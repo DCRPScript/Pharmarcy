@@ -1,0 +1,90 @@
+body{
+    font-family:'Inter', sans-serif;
+    background:linear-gradient(135deg,#1e3a8a,#3b82f6);
+    padding:40px 20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 25px 60px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#0f172a;
+    color:#fff;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+    border-bottom:1px solid #e2e8f0;
+}
+
+tr:hover{
+    background:#f1f5f9;
+}
+
+form{
+    display:grid;
+    gap:15px;
+}
+
+input{
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:12px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1e40af;
+}
+
+.edit{
+    background:#22c55e;
+    color:white;
+    padding:5px 10px;
+    border-radius:6px;
+    text-decoration:none;
+}
+
+.delete{
+    background:#ef4444;
+    color:white;
+    padding:5px 10px;
+    border-radius:6px;
+    text-decoration:none;
+}
+
+.back{
+    display:inline-block;
+    margin-top:20px;
+    padding:8px 14px;
+    background:#0f172a;
+    color:white;
+    border-radius:8px;
+    text-decoration:none;
+}

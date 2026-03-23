@@ -1,0 +1,178 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* ===== TITLE ===== */
+.title {
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+/* ===== CART CONTAINER ===== */
+.cart-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* ===== CART ITEM CARD ===== */
+.cart-item {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    transition: 0.3s ease;
+}
+
+.cart-item:hover {
+    transform: translateY(-4px);
+}
+
+/* ===== PRODUCT IMAGE ===== */
+.cart-item img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-right: 25px;
+    background: #f8fafc;
+    padding: 10px;
+}
+
+/* ===== DETAILS ===== */
+.details {
+    flex: 1;
+}
+
+.details h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.details p {
+    margin-bottom: 6px;
+    color: #555;
+}
+
+/* ===== QUANTITY BUTTONS ===== */
+.qty {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.qty a {
+    text-decoration: none;
+    background: #1e293b;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.qty a:hover {
+    background: #334155;
+}
+
+.qty span {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* ===== REMOVE BUTTON ===== */
+.remove {
+    display: inline-block;
+    margin-top: 12px;
+    color: #ef4444;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.remove:hover {
+    text-decoration: underline;
+}
+
+/* ===== TOTAL BOX ===== */
+.total-box {
+    background: #fff;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    text-align: right;
+}
+
+.total-box h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* ===== CHECKOUT BUTTON ===== */
+.checkout {
+    display: inline-block;
+    background: #16a34a;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.checkout:hover {
+    background: #15803d;
+}
+
+/* ===== CONTINUE SHOPPING ===== */
+.back {
+    display: inline-block;
+    margin-top: 30px;
+    text-decoration: none;
+    color: #1e293b;
+    font-weight: 500;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+/* ===== EMPTY CART ===== */
+.empty {
+    text-align: center;
+    margin: 60px 0;
+    font-size: 18px;
+    color: #777;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cart-item img {
+        margin-bottom: 15px;
+    }
+
+    .total-box {
+        text-align: center;
+    }
+}

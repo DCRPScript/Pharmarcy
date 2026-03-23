@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter', sans-serif;
+    background:linear-gradient(135deg,#1e3a8a,#3b82f6);
+    padding:40px 20px;
+}
+
+/* ===== MAIN CARD ===== */
+.wrapper{
+    max-width:1100px;
+    margin:0 auto;
+    background:#ffffff;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 25px 60px rgba(0,0,0,0.2);
+}
+
+.wrapper h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-weight:600;
+}
+
+/* ===== TABLE ===== */
+.table-box{
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#0f172a;
+    color:#fff;
+}
+
+th{
+    padding:14px;
+    font-size:14px;
+    font-weight:500;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #e2e8f0;
+    font-size:14px;
+}
+
+tbody tr:hover{
+    background:#f1f5f9;
+    transition:0.3s ease;
+}
+
+/* ===== NO DATA ===== */
+.no-data{
+    text-align:center;
+    padding:20px;
+    font-size:16px;
+    color:#64748b;
+}
+
+/* ===== BUTTONS ===== */
+.buttons{
+    text-align:center;
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:10px 20px;
+    margin:5px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s ease;
+}
+
+.edit{
+    background:#22c55e;
+    color:white;
+}
+
+.edit:hover{
+    background:#16a34a;
+}
+
+.back{
+    background:#0f172a;
+    color:white;
+}
+
+.back:hover{
+    background:#334155;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    .wrapper{
+        padding:25px;
+    }
+
+    th, td{
+        font-size:12px;
+        padding:8px;
+    }
+}
